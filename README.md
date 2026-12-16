@@ -13,4 +13,4 @@ Python, Django, JavaScript, React, Node.js, PostgreSQL
 
 ## Portfolio
 
-https://dr-jeremiahkiiru.github.io/jeremiah-kiru-portfolio/
+https://dr-jeremiahkiiru.github.io/
